@@ -1,5 +1,9 @@
 🌌 Future Grid Menu Hover
-<video src="./Hasil.mp4" width="100%" controls autoplay loop muted></video>
+
+
+https://github.com/user-attachments/assets/97160ec1-3b8e-46c5-a32f-c7db541b4d2d
+
+
 Proyek React + Vite yang menampilkan eksperimen desain antarmuka (UI) futuristik. Menggabungkan tipografi modern, arsitektur klasik, dan efek interaktif Dynamic Grid Overlays menggunakan manipulasi DOM di dalam React.
 
 ✨ Fitur Utama
@@ -11,7 +15,7 @@ Glassmorphism Design: Menggunakan teknik transparansi dan blur untuk memberikan 
 
 Responsive Typography: Implementasi teks "Menu Hover" dengan aksen span yang estetik.
 
-🛠️ Teknologi yang Digunakan
+🛠️ **Teknologi yang Digunakan**
 React.js (Functional Components & Hooks)
 
 Vite (Build Tool & Dev Server)
@@ -20,7 +24,7 @@ CSS3 (Flexbox, Grid, Mix-blend-mode, Transitions)
 
 JavaScript (ES6+) (DOM Manipulation, SetTimeout, Event Listeners)
 
-📁 Struktur Proyek
+📁** Struktur Proyek**
 Plaintext
 src/
 ├── assets/          # Folder untuk gambar (background/model)
@@ -28,7 +32,7 @@ src/
 ├── App.css          # Styling utama (Layout, Grid, Animations)
 └── main.jsx         # Entry point aplikasi
 🚀 Cara Menjalankan Proyek
-Clone repositori ini:
+**Clone repositori ini:**
 
 Bash
 git clone https://github.com/username/project-name.git
@@ -46,14 +50,14 @@ Bash
 npm run dev
 Buka browser dan akses http://localhost:5173.
 
-🎨 Detail Teknis: Grid Logic
+🎨 **Detail Teknis: Grid Logic**
 Sistem grid dihitung secara dinamis berdasarkan offsetWidth dan offsetHeight dari kontainer gambar.
 
 Ukuran Blok Default: 56px
 
 Durasi Reset: 300ms (menggunakan setTimeout untuk menghapus class .active)
 
-JavaScript
+**JavaScript**
 const numCols = Math.floor(imgContainerWidth / blockSize);
 const numRows = Math.floor(imgContainerHeight / blockSize);
 📸 Kredit Gambar
