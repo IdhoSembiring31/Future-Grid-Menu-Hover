@@ -1,0 +1,92 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+@font-face {
+  font-family: 'Gridula';
+  src: url('../assets/fonts/Gridula-Regular.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Wallpoet';
+  src: url('../assets/fonts/Wallpoet-Regular.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+.textbox{
+  font-size:5.5vw;
+  line-height: 170%;
+  text-transform: uppercase;
+
+}
+.h1{
+  font-family: 'Wallpoet';
+  color: #fff;
+}
+
+.h1:nth-child(2){
+  padding-left: 2vw;
+}
+
+span{
+  font-family: 'Gridula', sans-serif;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  gap:  clamp(1rem, 5vw, 10rem);
+; 
+} 
+
+.imgContainer{
+  position:relative;
+  width: 40vw;
+  height: clamp(20rem, 40vw, 50rem);
+  overflow: hidden;
+  clip-path: polygon(10% 0, 100% 0, 100% 100%, 9% 100%, 0 89%, 0 11%);
+} 
+
+img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.imgOverlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: color-dodge;
+  background-color: "#7a7a9f";
+}
+.imgBlocks{
+  position:relative;  
+  display:grid;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.blocks{
+  cursor: pointer;
+  opacity: 0;
+  mix-blend-mode: hard-light;
+  background-color: #0f0f3b;
+  transition: opacity 0.3s ease-in;
+}
+.blocks.active{
+  opacity: 1;
+}
